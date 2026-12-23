@@ -1,0 +1,14 @@
+# Web API
+fastapi>=0.115,<1
+uvicorn[standard]>=0.30,<1
+python-multipart>=0.0.20
+# Configuration and schemas
+pydantic>=2.9,<3
+pydantic-settings>=2.5,<3
+# Document processing
+pypdf>=6,<7
+langchain-text-splitters>=0.3,<2
+# Embeddings, vector store, LLM
+sentence-transformers>=3,<7
+chromadb>=1.0,<2
+google-genai>=2,<3
